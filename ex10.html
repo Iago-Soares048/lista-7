@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Começo: <input type="text" id="ipt_comeco"><br>
+    fim: <input type="text" id="ipt_fim"><br>
+    <button onclick="pares()">S2 Pares</button>
+    <div id="div_mensagem"></div>
+</body>
+</html>
+
+<script>
+    let contador = 0
+    let mensagem = ""
+    function pares() {
+        mensagem = ""
+        contador = 0
+        let comeco = Number(ipt_comeco.value)
+        let fim = Number(ipt_fim.value)
+
+        if (comeco < fim) {
+            while (contador < fim) {
+                if (contador > comeco) {
+                    mensagem += `${contador} <br>`
+                }
+                contador++
+            }
+        } else {
+            mensagem = `Insira um começo menor que o fim`
+        }
+
+        div_mensagem.innerHTML = mensagem
+
+    }
+</script>

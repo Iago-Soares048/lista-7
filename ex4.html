@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Pessoa que você mais ama na vida: <input type="text" id="ipt_pessoa"><br>
+    Quanto você ama ela: <input type="number" id="ipt_amor"> <br>
+    <button onclick="diga()">Expressar amor</button>
+    <div id="div_mensagem"></div>
+</body>
+</html>
+
+<script>
+    let carta = ''
+    let contador = 0
+    
+    function diga() {
+        let escrito = ipt_pessoa.value
+        let amor = Number(ipt_amor.value)
+
+        while (amor != 0) {
+            contador++
+            carta += `${contador}- ${escrito}, eu te amo! Sempre lembre disso! <br>`
+            amor--
+        }
+
+        div_mensagem.innerHTML = carta
+    }
+
+</script>
+<!-- 4. Expressar amor
+Crie um programa o qual:
+
+a) Pergunte o nome da pessoa que o usuário mais ama na vida
+
+b) Pergunte o quanto o usuário a ama (um número inteiro)
+
+c) Ao clicar num botão "Expressar amor", devem aparecer, abaixo dele, N vezes (conforme o valor em b)) a frase indicada em a), como neste exemplo (considerando o nome "Lady Gaga" e que ama "3")   
+
+      1 - Lady Gaga, eu te amo! Sempre lembre disso!   
+
+      2 - Lady Gaga, eu te amo! Sempre lembre disso!   
+
+      3 - Lady Gaga, eu te amo! Sempre lembre disso!   

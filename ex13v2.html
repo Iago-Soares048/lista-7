@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    Numero: <input type="text" id="ipt_numero"><br>
+    Frase: <input type="" id="ipt_frase"><br>
+    <button onclick="papagaio()">Papagaio</button>
+    <div id="div_mensagem"></div>
+</body>
+</html>
+
+<script>
+    let contador = 0
+    let contadorP = 0
+    let mensagem = ""
+    function papagaio() {
+        contador = 0
+        contadorP = 0
+        mensagem = ""
+        
+        let numero = ipt_numero.value
+        let frase = ipt_frase.value
+        
+        while (contador < numero) {
+            contador++
+            while (contadorP < contador) {
+                contadorP++
+                mensagem += ` ${frase}`
+            }
+            mensagem += `<br>`
+            contadorP = 0
+            alert(mensagem)
+        }
+    }
+</script>

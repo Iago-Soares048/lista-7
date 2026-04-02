@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <input type="text" id="ipt_mensagem">
+    <button onclick="diga()">Alguma coisa</button>
+    <div id="div_mensagem"></div>
+
+</body>
+
+</html>
+
+<script>
+    
+    let contador = 0;
+    function diga() {
+        let escrito = ipt_mensagem.value
+        let carta = ''
+
+        while (contador < 7) {
+            carta += `${contador+1}. ${escrito} <br>`
+            contador++
+        }
+
+        div_mensagem.innerHTML = carta
+    }
+
+</script>
+
+
+<!-- 3. Frase Numerada
+Refaça o programa anterior de tal forma que, antes de cada frase apareça um contador. Ex: Se a frase digitada foi “Boa Tarde” a página ficará assim:   
+
+   1. Boa tarde   
+
+   2. Boa tarde   
+
+   ...   
+
+   7. Boa tarde  
